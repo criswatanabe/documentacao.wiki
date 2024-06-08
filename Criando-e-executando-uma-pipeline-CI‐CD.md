@@ -107,3 +107,23 @@ Se for em Actions, pode ver que a pipeline ainda não foi executada mas se clica
 
 ![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/cdf91f10-a5e4-4a8f-ae56-c770acdc600b)
 
+
+
+![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/ea486165-65f1-4191-b642-5c8ff627adc4)
+Ao clicar em Actions, podemos ver que a pipeline está sendo executada (in progress):
+![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/63ca90c8-8a8d-4df1-a200-7b0c370800f4)
+e, pouco tempo dps, aparecerá finalizada:
+![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/a0d107b9-e147-400a-b78e-1a6da921c45c)
+ao clicar nela, poderemos ver detalhes/resultados:
+![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/1a6d30ef-dcf1-4e1e-9da0-bac4ea1cd045)
+![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/0423def5-e195-4a1b-8dd7-e9c96379de53)
+
+Na execução anterior, podemos ver que ocorreu falhas e não passou:
+![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/027b2527-c27c-490d-855f-62f5016cf7d6)
+![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/6783e3a4-c767-4536-a416-c8219632770d)
+
+
+
+
+
+
