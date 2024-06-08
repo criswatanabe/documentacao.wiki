@@ -30,6 +30,8 @@ A partir deste momento, não precisamos mais rodar projeto usando a key e podemo
 
 **npx cypress run**
 
+Não podemos esquecer de fazer a integração entre o cloud com o github, escolhendo um repositório:
+![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/62d362c5-5ed0-4fb2-9eb9-6da1f86b36d8)
 
 
 
