@@ -5,11 +5,14 @@ Caso não tenha o git instalado, faça o download e prossiga com a instalação.
 Caso tenha o git instalado, digite o comando **git init** para iniciar o git em seu projeto.
 Caso tenha o git no computador, ele fica em uma pasta oculta, rodando este comando, vai iniciar uma pasta dentro do seu projeto **.git** com todas as credenciais.
 
+**Branch** - é uma ramificação do nosso projeto. o Pacote final é a master (principal)
+
 ## Comandos úteis:
-**git status** - identificar a situação do codigo, vai mostrar o que você modificou
+**git status** - identificar a situação do código, vai mostrar o que foi modificado
+
+**git branch** - para ver todas as ramificações existentes localmente
 
 **git merge** - realizar merge entre duas branches separadas, união de codigo de branch separadas
-
 
 **git checkout – b nomedabranch** - utilizado para criar uma nova branch e fazer a navegação para a mesma
 se estiver na master e digitar o comando, vai carregar tudo da master p a branch nova
@@ -18,8 +21,17 @@ se estiver na master e digitar o comando, vai carregar tudo da master p a branch
 
 **git checkout nomedasuabranch** - muda de branch
 
-**git commit -m “descricao do seu commit”** - utilizado para descrever o que você está subindo no repositorio
+**git pull** - pega as atualizações mais recentes do repositório/servidor (pede as credenciais)
 
-**git push** - mandar o código p ficar online. Nossas alterações na nossa máquina e mandamos p tds verem
+Estes três comandos trabalham juntos:
 
-**Branch** - é uma ramificação do nosso projeto. o Pacote final é a master (principal)
+**git add .** - utilizado para adicionar todas as alterações realizadas localmente para posterior commit no servidor
+
+**git commit -m “descricao do seu commit”** - utilizado para levar as mudanças de um ambiente local para o repositório git. Podemos descrever a alteração para que todos estejam cientes do que foi feito.
+
+**git push** - mandar o código local para o servidor/repositório. 
+
+
+
+
+
