@@ -33,5 +33,15 @@ A partir deste momento, não precisamos mais rodar projeto usando a key e podemo
 Não podemos esquecer de fazer a integração entre o cloud com o github, escolhendo um repositório:
 ![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/62d362c5-5ed0-4fb2-9eb9-6da1f86b36d8)
 
+precisamos autorizar o github no cypress:
+
+Project settings> Integration > enable github – authorize cypress, escolher todos os repositorios e instalar, colocar senha e, depois voltará para a página, já autorizado
+![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/19db409d-5e9c-4e33-9ea2-6761cd192d13)
+![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/de9106ad-2d43-47c4-9d9b-94e29f7d3871)
+![image](https://github.com/criswatanabe/projeto-teste/assets/106974462/458b3b52-37b5-4a30-85cd-64cfcfcb2f6d)
+
+
+
+
 
 
