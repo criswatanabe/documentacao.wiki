@@ -27,6 +27,7 @@ Insira os valores e clique em **Add secret**:
 
 Desta forma seu projeto no vscode, estará associado ao github e ao cypress cloud.
 A partir deste momento, não precisamos mais rodar projeto usando a key e podemos acompanhar a execução no cypress cloud.
+
 **npx cypress run**
 
 
